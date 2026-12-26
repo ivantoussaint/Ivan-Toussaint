@@ -1,24 +1,42 @@
 # Hi, I'm Ivan Toussaint 👋
 
-**Business Technology Management student at Toronto Metropolitan University**  
-Toronto, Canada · [Connect on LinkedIn](https://www.linkedin.com/in/ivan-toussaint/)
+**Business Technology Management · Toronto Metropolitan University**  
+Toronto, Canada · BComm expected April 2028 · Dean’s List, Fall 2026 · [LinkedIn](https://www.linkedin.com/in/ivan-toussaint/)
 
-I'm interested in business intelligence and financial analysis. I like starting with a question about how a business is performing, then building a dashboard that lets people explore the numbers for themselves.
+When I ran a Shopify apparel business, I used sales trends to decide what to restock. That’s the kind of problem I enjoy working on today. What can the numbers tell us, and what might we miss if we take them at face value?
+
+My projects explore that question through financial analysis and machine learning.
 
 ## Featured project
 
-### [Fintech Financial Performance Dashboard ↗](https://github.com/ivantoussaint/Fintech--Financial-Performance-Dashboard)
+### [FinTech Financial Performance Dashboard ↗](https://github.com/ivantoussaint/Fintech--Financial-Performance-Dashboard)
 
-**When revenue grows, do profits and cash flow follow?**
+`Power BI` · `Power Query` · `DAX` · `Excel`
 
-I built an interactive Power BI dashboard to explore that question for **Robinhood, Block, and SoFi** across three fiscal years. I used Power Query to clean and combine data from annual filings so I could compare the companies side by side.
+I built a four-page dashboard to compare **SoFi, Robinhood, and Block** using their annual 10-K filings. Select a company to see how its growth, profitability, leverage, and cash flow compare with its peers.
 
-| Question | What to explore |
-| --- | --- |
-| Which company is growing fastest? | Year-over-year revenue growth |
-| How much of each dollar of revenue becomes profit? | Net profit margin and net income trends |
-| How much cash remains after capital spending? | Operating cash flow and free cash flow |
+The hardest part was making the comparisons fair. For example, Block reports bitcoin sales as revenue, even though much of that money goes toward buying the bitcoin it sells. I accounted for that pass-through revenue so readers could better interpret the growth figures.
 
-One design choice I made was to show margins alongside dollar amounts. A larger company can earn more in total while keeping less of every dollar it brings in. Seeing both measures makes that difference easier to spot.
+- Standardized **9 financial statements** by matching line items and converting figures to a common unit.
+- Built a star schema with separate company and year tables and wrote **30+ DAX measures**.
+- Used `TREATAS` and conditional formatting to keep peers visible while highlighting the selected company.
 
-[Explore the dashboard project →](https://github.com/ivantoussaint/Fintech--Financial-Performance-Dashboard)
+## More of my work
+
+### Credit card fraud detection
+
+`Python` · `pandas` · `scikit-learn` · `Matplotlib`
+
+Only 492 of the 284,807 transactions in this dataset were fraudulent. A model that labelled every transaction legitimate would score **99.83% accuracy** while missing every fraud case.
+
+I trained a logistic regression model and evaluated it using precision, recall, and a confusion matrix. The model achieved **94% recall**, meaning it flagged 94% of the actual fraud cases in the test set.
+
+## Beyond the projects
+
+- **Founder, BLC Inc.** — Grew a Shopify apparel business to over **$50,000 in revenue in six months** while managing suppliers, inventory, and fulfillment.
+- **Web Development Instructor, Black Boys Code** — Mentored **30+ students** through hands-on coding projects and taught debugging and version control with Git.
+- **Project Development Coordinator Assistant, DrySeal Concrete Solutions** — Gathered on-site data to help teams estimate materials, labour, costs, and timelines.
+
+---
+
+Interested in financial analytics, teaching code, or building a business? [Let’s connect on LinkedIn.](https://www.linkedin.com/in/ivan-toussaint/)
